@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #eef4fb 0%, #dce8f5 100%);
+  color: #1e293b;
+}
+
+.container {
+  width: 100%;
+  max-width: 460px;
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.1);
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+  color: #0f4c81;
+  letter-spacing: -0.4px;
+}
+
+.subtitulo {
+  margin: 0 0 22px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.acoes {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input {
+  flex: 1 1 170px;
+  padding: 11px 14px;
+  font-size: 16px;
+  color: #0f172a;
+  background-color: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+input:focus {
+  background-color: #ffffff;
+  border-color: #0f4c81;
+  box-shadow: 0 0 0 3px rgba(15, 76, 129, 0.15);
+}
+
+button {
+  padding: 11px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.12s, background-color 0.2s, box-shadow 0.2s;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+#buscar {
+  background-color: #0f4c81;
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 4px 12px rgba(15, 76, 129, 0.25);
+}
+
+#buscar:hover {
+  background-color: #09365c;
+}
+
+#limpar {
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+#limpar:hover {
+  background-color: #e2e8f0;
+}
+
+.aviso {
+  min-height: 22px;
+  margin: 16px 0 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #b45309;
+}
+
+#endereco {
+  margin-top: 16px;
+  padding: 18px 20px;
+  background-color: #f0f7ff;
+  border: 1px solid #bfdbfe;
+  border-left: 5px solid #0f4c81;
+  border-radius: 12px;
+}
+
+#endereco p {
+  margin: 8px 0;
+  font-size: 15px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px dashed #cbd5e1;
+  padding-bottom: 6px;
+}
+
+#endereco p:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+#endereco span {
+  color: #475569;
+  font-weight: 600;
+}
+
+#endereco b {
+  color: #0f172a;
+  text-align: right;
+}
